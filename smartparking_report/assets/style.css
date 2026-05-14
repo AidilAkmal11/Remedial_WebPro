@@ -1,0 +1,114 @@
+/* assets/style.css - SmartParking Report */
+
+body {
+    background-color: #f0f4f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ── Navbar ── */
+.navbar-brand {
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+}
+
+/* ── Cards ── */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+    font-weight: 600;
+}
+
+/* ── Stat Cards (Dashboard) ── */
+.stat-card {
+    border-left: 5px solid;
+    transition: transform 0.2s;
+}
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+.stat-card.total    { border-color: #0d6efd; }
+.stat-card.ringan   { border-color: #198754; }
+.stat-card.sedang   { border-color: #ffc107; }
+.stat-card.berat    { border-color: #dc3545; }
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* ── Auth Pages ── */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+    padding: 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}
+
+.auth-logo {
+    font-size: 2.5rem;
+    color: #0d6efd;
+}
+
+/* ── Tables ── */
+.table th {
+    background-color: #0d6efd;
+    color: white;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #e8f0fe;
+}
+
+/* ── Badges ── */
+.badge-ringan { background-color: #198754; }
+.badge-sedang { background-color: #ffc107; color: #000; }
+.badge-berat  { background-color: #dc3545; }
+
+/* ── Foto Preview ── */
+.foto-preview {
+    max-width: 80px;
+    max-height: 60px;
+    border-radius: 6px;
+    object-fit: cover;
+    border: 2px solid #dee2e6;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+.foto-preview:hover {
+    transform: scale(1.1);
+}
+
+/* ── Form ── */
+.form-label {
+    font-weight: 500;
+}
+
+/* ── Alerts ── */
+.alert {
+    border-radius: 10px;
+}
+
+/* ── Main content grows to push footer down ── */
+main {
+    flex: 1;
+}
